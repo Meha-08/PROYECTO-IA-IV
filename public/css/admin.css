@@ -1,0 +1,27 @@
+body { font-family: 'Inter', sans-serif; }
+
+/* Sidebar */
+.sidebar-link { transition: all 0.2s ease; }
+.sidebar-link:hover { background: rgba(255,255,255,0.15); }
+.sidebar-link.active { background: rgba(255,255,255,0.2); border-left: 3px solid #B08D57; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #c1c8c6; border-radius: 3px; }
+
+/* Stat Cards (Dashboard) */
+.stat-card { transition: all 0.3s ease; }
+.stat-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+
+/* Product Cards (Productos) */
+.product-card { transition: all 0.3s ease; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.1); }
+
+/* Upload Zone (Productos) */
+.upload-zone { transition: all 0.2s ease; }
+.upload-zone:hover { border-color: #B08D57; background: #fdf8f0; }
+.upload-zone.dragover { border-color: #B08D57; background: #fdf8f0; }
+
+/* Modal (Productos) */
+.modal-overlay { transition: opacity 0.3s ease; }
+.modal-content { transition: transform 0.3s ease, opacity 0.3s ease; }
